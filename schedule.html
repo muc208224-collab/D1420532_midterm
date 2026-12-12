@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>場次與報名｜光影漫遊 2026 大二影展專題</title>
+  <meta name="description" content="2026 光影漫遊大二影展專題放映場次時刻表、映後座談時間與線上免費索票報名表單。" />
+  <meta name="keywords" content="2026影展, 放映場次, 免費索票, 映後座談, 光影漫遊" />
+  <meta name="author" content="D1420532 陳慕希" />
+
+  <!-- Open Graph 社群分享 SEO 設定 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="場次與報名｜光影漫遊 2026 大二影展專題" />
+  <meta property="og:description" content="查詢 2026 光影漫遊影展三日放映時刻表與映後座談資訊，立即線上登記免費索票。" />
+  <meta property="og:image" content="images/og-cover.jpg" />
+
+  <!-- 模組化 CSS 樣式表 -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/rwd.css" />
+</head>
+<body>
+  <div class="page-grid">
+    <!-- 頁首與主導覽列 -->
+    <header class="site-header">
+      <div class="brand">
+        <a href="index.html">🎬 光影漫遊 2026 影展</a>
+      </div>
+      <nav class="main-nav" aria-label="主導覽列">
+        <a href="index.html">影展首頁</a>
+        <a href="films.html">參展片單</a>
+        <a href="schedule.html" class="active">場次與報名</a>
+      </nav>
+    </header>
+
+    <!-- 側邊欄 -->
+    <aside class="site-sidebar">
+      <section class="sidebar-box">
+        <h2>交通與場館資訊</h2>
+        <p><strong>放映地點：</strong>校內演藝廳／黑盒子劇場</p>
+        <p><strong>入場時間：</strong>開演前 20 分鐘開放排隊驗票入場</p>
+        <p><strong>觀影須知：</strong>場內禁止飲食，放映期間請將手機轉為靜音並勿攝錄影。</p>
+      </section>
+
+      <section class="sidebar-box">
+        <h2>策展聯絡窗口</h2>
+        <p><strong>策展人：</strong>陳慕希（D1420532）</p>
+        <p>團體包場或無障礙座位需求，請於開演前兩日來信聯繫。</p>
+      </section>
+    </aside>
+
+    <!-- 主要內容區 -->
+    <main class="site-main">
+      <!-- 放映場次時刻表 -->
+      <section class="sidebar-box">
+        <h1>2026 放映場次時刻表</h1>
+        <p style="margin: 12px 0;">
+          <strong>場次 A（開幕聯映）：</strong>
+          <time datetime="2026-12-18T18:30">2026/12/18（五）18:30 – 20:30</time>｜《末班車的風景》＋開幕導演座談
+        </p>
+        <p style="margin: 12px 0;">
+          <strong>場次 B（紀實專場）：</strong>
+          <time datetime="2026-12-19T14:00">2026/12/19（六）14:00 – 16:00</time>｜《巷口老麵攤》＋主創團隊 Q&amp;A
+        </p>
+        <p style="margin: 12px 0;">
+          <strong>場次 C（閉幕特映）：</strong>
+          <time datetime="2026-12-20T19:00">2026/12/20（日）19:00 – 21:00</time>｜《訊號雜訊》＋觀眾票選頒獎典禮
+        </p>
+      </section>
+
+      <!-- 線上免費索票表單 -->
+      <section class="sidebar-box" style="margin-top: 24px;">
+        <h2>線上免費索票登記</h2>
+        <form action="#" method="post" onsubmit="event.preventDefault(); alert('索票登記已送出！開演前 20 分鐘憑姓名與學號至服務台取票。');">
+          <p style="margin-bottom: 12px;">
+            <label for="visitor-name"><strong>姓名：</strong></label><br />
+            <input type="text" id="visitor-name" name="visitor-name" required placeholder="請輸入您的姓名" style="width: 100%; max-width: 360px; padding: 8px; margin-top: 4px;" />
+          </p>
+          <p style="margin-bottom: 12px;">
+            <label for="visitor-email"><strong>電子信箱：</strong></label><br />
+            <input type="email" id="visitor-email" name="visitor-email" required placeholder="example@mail.com" style="width: 100%; max-width: 360px; padding: 8px; margin-top: 4px;" />
+          </p>
+          <p style="margin-bottom: 16px;">
+            <label for="session-select"><strong>選擇場次：</strong></label><br />
+            <select id="session-select" name="session-select" style="width: 100%; max-width: 360px; padding: 8px; margin-top: 4px;">
+              <option value="A">場次 A｜12/18（五）18:30《末班車的風景》</option>
+              <option value="B">場次 B｜12/19（六）14:00《巷口老麵攤》</option>
+              <option value="C">場次 C｜12/20（日）19:00《訊號雜訊》</option>
+            </select>
+          </p>
+          <button type="submit" class="btn-primary">送出索票登記</button>
+          <a href="index.html" style="margin-left: 16px;">返回影展首頁</a>
+        </form>
+      </section>
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="site-footer">
+      <p>© 2026 光影漫遊影展專題製作團隊｜D1420532 陳慕希｜期中考網頁設計專案</p>
+    </footer>
+  </div>
+</body>
+</html>
