@@ -1,0 +1,45 @@
+.page-grid {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  gap: 20px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.site-header {
+  grid-area: header;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid #2d333f;
+}
+
+.site-sidebar {
+  grid-area: sidebar;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.site-main {
+  grid-area: main;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.site-footer {
+  grid-area: footer;
+  text-align: center;
+  padding: 20px 0;
+  color: var(--text-muted);
+  border-top: 1px solid #2d333f;
+}
